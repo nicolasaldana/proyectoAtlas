@@ -1,0 +1,361 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;/* reinicia el modelo de caja para que el padding y el border no afecten al ancho total del elemento */
+  font-family: 'Open Sans', sans-serif;
+}
+
+
+.header {
+  background-image: url('../assents/images/banner-bk.jpg');
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  padding: 100px 0;
+  position: relative;
+}
+
+.container {
+  width: 85%;
+  margin: 0 auto;
+}
+
+.logo {
+  width: 100px;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+.access {
+  text-align: right;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  font-size: 60px;
+  line-height: 1.2;
+  max-width: 600px;
+}
+
+.parrafo {
+  font-size: 18px;
+  max-width: 600px;
+  margin: 30px 0;
+}
+
+.boton-principal {
+  background: #00ffad;
+  color: #112440;
+  padding: 15px 30px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;/* hace que el texto del botón sea más grueso */
+}
+
+.features {
+  text-align: center;
+  padding: 80px 20px;
+  background: #fff;
+}
+
+.cards {
+  display: flex;
+  justify-content: space-evenly;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+.card {
+  width: 250px;
+  text-align: center;
+}
+
+.card img {
+  width: 200px;
+  height: auto;
+  margin-bottom: 15px;
+}
+
+.diagonal{
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  padding: 80px 20px;
+  background:linear-gradient(to top left, rgb(0, 255, 173) 50%, white 50%);
+  color: #112440;
+}
+
+.safe {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  padding: 80px 20px;
+  background: #00ffad;
+  color: #112440;
+}
+
+.diagonal .content,
+.safe .content {
+  max-width: 500px;
+}
+
+.diagonal img,
+.safe img {
+  max-width: 600px;
+  width: 100%;
+  height: auto;
+  margin-top: 20px;
+}
+
+.content h2 {
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  background: #112440;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 20px;
+  text-decoration: none;
+}
+
+.pricing {
+  padding: 80px 20px;
+  text-align: center;
+  background: #fff;
+}
+
+.plans {
+  display: flex;
+  justify-content: center;
+
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+.plan {
+  padding: 30px;
+  width: 280px;
+}
+
+
+
+.featured {
+  background: #112440;
+  color: #fff;
+  border-radius: 5px;
+}
+
+.price {
+  font-size: 32px;
+  font-weight: bold;
+  margin: 20px 0;
+}
+
+.price span {
+  font-size: 10px;
+}
+
+.plan ul {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.plan ul li {
+  margin: 10px 0;
+}
+
+.btn-outline {
+  display: inline-block;
+  padding: 10px 20px;
+  border: 2px solid #112440;
+  border-radius: 20px;
+  color: #112440;
+  text-decoration: none;
+}
+
+.featured .btn {
+  background: #00ffad;
+  color: #112440;
+}
+
+.logos {
+  display: flex;
+  justify-content:space-evenly;
+  padding: 40px 20px;
+  background: #f8f8f8;
+  flex-wrap: wrap;
+}
+
+.logos img {
+  max-width: 200px;
+  height: auto;
+  
+}
+
+.contact {
+  background-image: url('../assents/images/contact-bk.jpg');
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  padding: 60px 20px;
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+}
+
+.contact .info {
+  max-width: 400px;
+}
+
+.info p{
+  padding: 10px;  
+}
+
+.formulario {
+  max-width: 600px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;/* espacio entre los campos del formulario */
+  color: #00ffad;
+}
+
+.fila {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.campo {
+  flex: 1;/* permite que los campos se ajusten al espacio disponible */
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+input,
+textarea {
+  padding: 12px;
+  background: transparent;
+  border: 1px solid #00ffad;
+  border-radius: 5px;
+  color: white;
+  font-size: 14px;
+  outline: none;
+}
+
+textarea {
+  resize: none;
+  min-height: 100px;
+}
+
+button {
+  padding: 15px;
+  border: none;
+  border-radius: 30px;
+  background: #00ffad;
+  color: #112440;
+  font-weight: bold;
+  font-size: 16px;
+
+}
+
+
+.pie-pagina {
+  background-color: #122041;
+  padding: 20px;
+  color: #fff;
+}
+
+.contenido-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  flex-wrap:wrap;
+}
+
+.redes-sociales {
+  display: flex;
+  align-items: center;
+}
+
+.redes-sociales a {
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  width: 35px;
+  height: 35px;
+  background-color: #fff;
+  border-radius: 50%;
+  color: #122041;
+  text-decoration: none;
+  font-size: 16px;
+  margin-left: 10px;
+
+}
+
+@media (max-width: 1279px) {
+
+
+  .content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+  }
+}
+
+@media (max-width: 920px) {
+  .container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+
+
+  .content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+  }
+}
+
+@media(max-width:480px){
+  .header{
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .access{
+    display: none;
+  }
+
+  .contenido-footer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+  }
+  .redes-sociales{
+    margin-top: 12px;
+  }
+}
